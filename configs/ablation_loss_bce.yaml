@@ -1,0 +1,31 @@
+# Ablation C: BCE-with-logits only (no Dice term).
+run_name: effb0_imagenet_bce_256
+seed: 42
+output_dir: runs
+
+data:
+  root: data/kvasir-seg/Kvasir-SEG
+  split_csv: data/splits/split_seed42.csv
+  image_size: 256
+  batch_size: 16
+  eval_batch_size: 16
+  num_workers: 0
+
+model:
+  arch: Unet
+  encoder: efficientnet-b0
+  encoder_weights: imagenet
+  in_channels: 3
+  classes: 1
+
+loss:
+  name: bce
+
+train:
+  epochs: 30
+  lr: 0.0003
+  weight_decay: 0.0001
+  amp: true
+  grad_clip: 1.0
+  min_lr_ratio: 0.01
+  patience: 12

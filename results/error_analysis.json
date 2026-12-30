@@ -1,0 +1,135 @@
+{
+  "run": "effb0_imagenet_bcedice_256",
+  "by_size": {
+    "Small (<5%)": {
+      "n": 20,
+      "mean_dice": 0.8273972035814825,
+      "median_dice": 0.9087379541434785,
+      "ci_low": 0.7414322301203106,
+      "ci_high": 0.8978676836284291
+    },
+    "Medium (5–15%)": {
+      "n": 40,
+      "mean_dice": 0.9394964088413106,
+      "median_dice": 0.9587584111096137,
+      "ci_low": 0.9137921396552614,
+      "ci_high": 0.9588932280154269
+    },
+    "Large (≥15%)": {
+      "n": 40,
+      "mean_dice": 0.8890666244098352,
+      "median_dice": 0.959209380189077,
+      "ci_low": 0.8341728092599183,
+      "ci_high": 0.9340766994273507
+    }
+  },
+  "by_contrast": {
+    "Low contrast": {
+      "n": 34,
+      "mean_dice": 0.8309589981684615,
+      "median_dice": 0.9277919320278714,
+      "ci_low": 0.751866483545694,
+      "ci_high": 0.8944736137944708
+    },
+    "Mid contrast": {
+      "n": 32,
+      "mean_dice": 0.9347069547216303,
+      "median_dice": 0.9554921241479555,
+      "ci_low": 0.9041836848943382,
+      "ci_high": 0.9570866967950254
+    },
+    "High contrast": {
+      "n": 34,
+      "mean_dice": 0.9272716739075181,
+      "median_dice": 0.9617806848536401,
+      "ci_low": 0.9009139654770828,
+      "ci_high": 0.9514171864866273
+    }
+  },
+  "correlations": {
+    "area_pct": {
+      "spearman_rho": 0.20978097809780977,
+      "p_value": 0.036188348029245476,
+      "n": 100
+    },
+    "contrast": {
+      "spearman_rho": 0.3219561956195619,
+      "p_value": 0.0010887887124559935,
+      "n": 100
+    },
+    "brightness": {
+      "spearman_rho": -0.07981998199819981,
+      "p_value": 0.4298635462720882,
+      "n": 100
+    }
+  },
+  "failures": {
+    "n_dice_lt_0.5": 4,
+    "n_dice_lt_0.7": 6,
+    "n_zero_prediction": 0,
+    "worst5": [
+      {
+        "stem": "cju2ro5jqsy680988pi6qsujw",
+        "dice": 0.1344174152571345,
+        "area_pct": 21.652708897245383,
+        "contrast": 0.0037798713235294
+      },
+      {
+        "stem": "cju5uhrdwkmsu0817ervv91l8",
+        "dice": 0.2963560575595488,
+        "area_pct": 1.7484273790819516,
+        "contrast": 0.0824362362132353
+      },
+      {
+        "stem": "cju5yeqiwmkgl0801fzv2douc",
+        "dice": 0.3844708093540204,
+        "area_pct": 20.68853867248158,
+        "contrast": 0.0572171678730085
+      },
+      {
+        "stem": "cju8auylgqx0z0871u4o4db7o",
+        "dice": 0.4988338592468262,
+        "area_pct": 2.8284920159136737,
+        "contrast": 0.0876873240751378
+      },
+      {
+        "stem": "cju15ptjtppz40988odsm9azx",
+        "dice": 0.568135395392704,
+        "area_pct": 5.94885697092737,
+        "contrast": 0.1971843046300551
+      }
+    ],
+    "best5": [
+      {
+        "stem": "cju8dm2cau2km0818jsv9eeq2",
+        "dice": 0.9860975132172436,
+        "area_pct": 11.75333360590149,
+        "contrast": 0.5268982681573606
+      },
+      {
+        "stem": "cju31y80qbawn0801twwm2l5s",
+        "dice": 0.9836430046054324,
+        "area_pct": 18.966821110933587,
+        "contrast": 0.2510553397384344
+      },
+      {
+        "stem": "cju3u39fog1bo0871lxjrabks",
+        "dice": 0.9830449526129637,
+        "area_pct": 8.679347602810074,
+        "contrast": 0.2338308596143535
+      },
+      {
+        "stem": "cju5fw37edaae0801vkwvocn7",
+        "dice": 0.9828223884278556,
+        "area_pct": 9.255408917541432,
+        "contrast": 0.0851678586473652
+      },
+      {
+        "stem": "cju8c9akjsdjj0850s67uzlxq",
+        "dice": 0.982458330732365,
+        "area_pct": 12.116778432567909,
+        "contrast": 0.1588637108896292
+      }
+    ]
+  }
+}

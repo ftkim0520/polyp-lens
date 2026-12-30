@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository and the Kvasir-SEG dataset paper."
+title: "PolypLens: A Reproducible Study of Lightweight Polyp Segmentation on Kvasir-SEG"
+type: software
+version: 1.0.0
+date-released: 2026-12-30
+authors:
+  - family-names: Jin
+    given-names: Minghao
+repository-code: "https://github.com/ftkim0520/polyp-lens"
+license: MIT
+references:
+  - type: conference-paper
+    title: "Kvasir-SEG: A Segmented Polyp Dataset"
+    authors:
+      - family-names: Jha
+        given-names: Debesh
+      - family-names: Smedsrud
+        given-names: Pia H.
+      - family-names: Riegler
+        given-names: Michael A.
+      - family-names: Halvorsen
+        given-names: Pal
+      - family-names: de Lange
+        given-names: Thomas
+      - family-names: Johansen
+        given-names: Dag
+      - family-names: Johansen
+        given-names: Havard D.
+    conference: "MultiMedia Modeling (MMM)"
+    year: 2020

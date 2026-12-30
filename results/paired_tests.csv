@@ -1,0 +1,10 @@
+name,label,n,mean_delta,ci_low,ci_high,p_two_sided
+effb0_scratch_bcedice_256_test,EfficientNet-B0 · from scratch · BCE+Dice [effb0_scratch_bcedice_256],100,-0.1478415627048488,-0.1856471562116395,-0.11344969023385061,0.0
+resnet18_imagenet_bcedice_256_test,ResNet-18 · BCE+Dice [resnet18_imagenet_bcedice_256],100,0.0022805819846104117,-0.00844959740637698,0.01377601719776264,0.7052
+mobilenetv2_imagenet_bcedice_256_test,MobileNetV2 · BCE+Dice [mobilenetv2_imagenet_bcedice_256],100,-0.011380535063673642,-0.03080424445064385,0.006203103301908333,0.208
+effb0_imagenet_bce_256_test,EfficientNet-B0 · BCE [effb0_imagenet_bce_256],100,-0.002469063507028005,-0.01501922422721031,0.014130959517172458,0.6852
+effb0_imagenet_dice_256_test,EfficientNet-B0 · Dice [effb0_imagenet_dice_256],100,0.008154658140623095,-0.0036714542622455623,0.022843514545386072,0.2172
+effb0_imagenet_bcedice_256_test_tta,EfficientNet-B0 · BCE+Dice · TTA,100,0.001568033992559497,-0.00314016229554837,0.006388872325159332,0.5204
+effb0_imagenet_bcedice_256_seed123_test,EfficientNet-B0 · BCE+Dice [effb0_imagenet_bcedice_256_seed123],100,0.0016543589825807597,-0.00640112883005767,0.00988985382563087,0.7168
+effb0_imagenet_bcedice_256_seed2024_test,EfficientNet-B0 · BCE+Dice [effb0_imagenet_bcedice_256_seed2024],100,0.00412609587386316,-0.006895968216569744,0.019810408237854082,0.6108
+effb0_imagenet_bcedice_352_test,EfficientNet-B0 · BCE+Dice [effb0_imagenet_bcedice_352],100,0.005407940581300226,-0.006009824540666637,0.01729968037248313,0.362

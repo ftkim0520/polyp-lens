@@ -1,0 +1,2 @@
+arch,encoder,image_size,params_M,gflops,latency_ms_bs1,fps_bs1,latency_ms_bs16,fps_bs16,peak_mem_mb_bs1,device,dtype
+Unet,efficientnet-b0,352,6.251,11.18,15.19,65.8,73.41,13.6,178.8,NVIDIA GeForce RTX 3060 Laptop GPU,fp32

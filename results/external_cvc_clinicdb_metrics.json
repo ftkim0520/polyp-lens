@@ -1,0 +1,36 @@
+{
+  "name": "external_cvc_clinicdb",
+  "dataset": "CVC-ClinicDB",
+  "protocol": "zero-shot external validation (trained on Kvasir-SEG train split only)",
+  "checkpoint": "runs/effb0_imagenet_bcedice_256/best.pt",
+  "run_name": "effb0_imagenet_bcedice_256",
+  "n": 612,
+  "image_size": 256,
+  "tta": false,
+  "threshold": 0.5,
+  "epoch": 26,
+  "val_dice": 0.9042720067785056,
+  "model": {
+    "arch": "Unet",
+    "encoder": "efficientnet-b0",
+    "encoder_weights": "imagenet",
+    "in_channels": 3,
+    "classes": 1
+  },
+  "loss": {
+    "name": "bce_dice",
+    "bce_weight": 0.5,
+    "dice_weight": 0.5,
+    "smooth": 1.0
+  },
+  "metrics": {
+    "dice": 0.8287878419220708,
+    "iou": 0.7525324938511669,
+    "precision": 0.8858157422000755,
+    "recall": 0.8358260567432086,
+    "hd95": 30.46586878545203,
+    "n": 612
+  },
+  "eval_sec": 11.6,
+  "source": "Bernal et al., 2015 (CVC-ClinicDB)"
+}

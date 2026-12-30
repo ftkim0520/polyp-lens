@@ -1,0 +1,24 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+_scratch/
+
+# Data (downloaded by prepare_data.py)
+data/
+weights/
+
+# Training outputs (weights are published via GitHub Releases)
+runs/
+results/predictions/
+
+# Local env / editors
+.env
+.idea/
+.vscode/
+*.log
+
+release/

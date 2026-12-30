@@ -1,0 +1,31 @@
+{
+  "name": "effb0_imagenet_bce_256_test",
+  "run_name": "effb0_imagenet_bce_256",
+  "checkpoint": "runs/effb0_imagenet_bce_256/best.pt",
+  "split": "test",
+  "n": 100,
+  "image_size": 256,
+  "tta": false,
+  "threshold": 0.5,
+  "epoch": 28,
+  "val_dice": 0.9013233734876717,
+  "model": {
+    "arch": "Unet",
+    "encoder": "efficientnet-b0",
+    "encoder_weights": "imagenet",
+    "in_channels": 3,
+    "classes": 1
+  },
+  "loss": {
+    "name": "bce"
+  },
+  "metrics": {
+    "dice": 0.8944355905097267,
+    "iou": 0.8279071303258582,
+    "precision": 0.9168936454276563,
+    "recall": 0.9041034132919044,
+    "hd95": 22.656146933621287,
+    "n": 100
+  },
+  "eval_sec": 2.0
+}

@@ -1,0 +1,34 @@
+{
+  "name": "resnet18_imagenet_bcedice_256_test",
+  "run_name": "resnet18_imagenet_bcedice_256",
+  "checkpoint": "runs/resnet18_imagenet_bcedice_256/best.pt",
+  "split": "test",
+  "n": 100,
+  "image_size": 256,
+  "tta": false,
+  "threshold": 0.5,
+  "epoch": 30,
+  "val_dice": 0.9133453083276843,
+  "model": {
+    "arch": "Unet",
+    "encoder": "resnet18",
+    "encoder_weights": "imagenet",
+    "in_channels": 3,
+    "classes": 1
+  },
+  "loss": {
+    "name": "bce_dice",
+    "bce_weight": 0.5,
+    "dice_weight": 0.5,
+    "smooth": 1.0
+  },
+  "metrics": {
+    "dice": 0.8991852360013651,
+    "iou": 0.8393834269177017,
+    "precision": 0.9114476873911447,
+    "recall": 0.9232519057050559,
+    "hd95": 27.312926734487373,
+    "n": 100
+  },
+  "eval_sec": 1.8
+}
