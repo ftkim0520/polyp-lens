@@ -8,6 +8,7 @@
 ![Dataset](https://img.shields.io/badge/Dataset-Kvasir--SEG-6b7280)
 ![Status](https://img.shields.io/badge/status-research%20prototype-orange)
 ![GitHub](https://img.shields.io/badge/GitHub-ftkim0520%2Fpolyp--lens-181717?logo=github)
+![Release](https://img.shields.io/github/v/release/ftkim0520/polyp-lens)
 
 > **Research and educational prototype only — not a medical device and not validated for clinical use.**
 > See [Responsible use and limitations](#responsible-use-and-limitations).

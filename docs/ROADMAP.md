@@ -17,7 +17,7 @@
 - [x] 效率基准：6.25M 参数 / 5.92 GFLOPs / bs=1 15.1 ms（66 FPS，FP32，RTX 3060 Laptop）
 - [x] 误差分析 + 失败案例 + 阈值敏感性；CVC-ClinicDB 612 帧零样本外部验证（Dice 0.829，TTA 0.837）
 - [x] README、英文报告、韩语摘要、简历要点、面试手册、Day 1–7 学习笔记、Gradio 预览图
-- [ ] **待你完成**：告诉我 GitHub 用户名 + 提交用姓名/邮箱 → `git commit`、创建公开仓库、推送、打 Release v1.0.0
+- [x] **已发布**（2026-12-30）：公开仓库 <https://github.com/ftkim0520/polyp-lens>（commit `b7320eb`，85 个文件）· Release v1.0.0 <https://github.com/ftkim0520/polyp-lens/releases/tag/v1.0.0>（模型包 22.3 MB + 结果包 5.1 MB）
 
 > 说明：本机开启了 Windows Smart App Control，新版 PyTorch 的未签名 DLL 会被拦截；
 > 因此固定使用 **torch 2.1.2 + Python 3.10**。预训练权重通过 `scripts/download_weights.py`
@@ -77,10 +77,10 @@
 
 ## Day 7（01-05）发布与验收
 
-- [ ] 整理仓库：`.gitignore`、LICENSE、CITATION、requirements、目录结构
-- [ ] GitHub 登录并创建公开仓库 `polyp-lens`，推送代码
-- [ ] 创建 Release v1.0.0，上传主模型权重与结果（或链接 Hugging Face）
-- [ ] 从零验证：按 README 步骤能下载数据、复现评估、启动 demo
+- [x] 整理仓库：`.gitignore`、`.gitattributes`、LICENSE、CITATION、requirements、单元测试、目录结构
+- [x] 创建公开仓库 `ftkim0520/polyp-lens`，推送 `main` 分支与 `v1.0.0` 标签
+- [x] 创建 Release v1.0.0，上传模型包与结果包（两个附件均为 uploaded 状态）
+- [x] 发布后验证：全新 `git clone` 后 9 个单元测试通过；从 Release 下载的模型包重新评估，5 项指标与报告完全一致（数据下载与完整训练未在克隆目录重跑）
 - [ ] 英文 60–90 秒 demo 视频脚本 + 模拟面试 10 分钟
 - 产出：公开 GitHub 仓库链接 + 可验证的 Release + 申请材料
 
